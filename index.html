@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مجلتي — الصفحة الرئيسية</title>
+<meta name="description" content="مجلتك الحديثة — دمج بين تصميم Fletro و Squeeze. مجلة عربية سريعة ومتجاوبة.">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="assets/img/favicon.png">
+<!-- JSON-LD basic site -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"مجلتي","url":"https://USERNAME.github.io/REPO/"}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="top-ticker" id="newsTicker" aria-hidden="false">
+    <span class="ticker-label">أخبار:</span>
+    <div class="ticker-items">
+      <a href="post1.html">وزير التقنية يعلن تحديثًا كبيرًا</a>
+      <a href="post2.html">قائمة أفضل 10 تطبيقات 2025</a>
+      <a href="post3.html">نصائح لزيادة سرعة موقعك</a>
+    </div>
+  </div>
+
+  <div class="header-main">
+    <div class="logo"><a href="index.html">مجلتي</a></div>
+    <nav class="main-nav" role="navigation" aria-label="القائمة الرئيسية">
+      <a href="#">الرئيسية</a>
+      <a href="#">تقنية</a>
+      <a href="#">ترفيه</a>
+      <a href="#">موضة</a>
+      <a href="#">اتصل بنا</a>
+    </nav>
+    <div class="header-actions">
+      <button id="toggleDark" aria-pressed="false" title="تبديل الوضع الليلي">🌙</button>
+      <input type="search" id="siteSearch" placeholder="ابحث..." aria-label="بحث">
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <article class="hero-card">
+      <img data-src="assets/img/hero.jpg" alt="مقال مميز" class="lazy" />
+      <div class="hero-body">
+        <a class="cat" href="#">تقنية</a>
+        <h1><a href="post1.html">عنوان المقال المميز — أحدث أخبار التقنية</a></h1>
+        <p class="meta">بقلم فريق التحرير • <span class="read-time">4 دقائق</span> • <span class="views">— مشاهدة</span></p>
+      </div>
+    </article>
+
+    <aside class="side-cards">
+      <article class="card small">
+        <img data-src="assets/img/thumb1.jpg" alt="thumb1" class="lazy" />
+        <h3><a href="post2.html">أفضل تطبيقات 2025</a></h3>
+      </article>
+      <article class="card small">
+        <img data-src="assets/img/thumb2.jpg" alt="thumb2" class="lazy" />
+        <h3><a href="post3.html">تحسين سرعة الموقع</a></h3>
+      </article>
+    </aside>
+  </section>
+
+  <section class="grid" id="postGrid">
+    <article class="post-card">
+      <img data-src="assets/img/post1.jpg" alt="post1" class="lazy" />
+      <div class="card-body">
+        <a class="cat" href="#">أخبار</a>
+        <h2><a href="post1.html">عنوان المقال — خبر مهم اليوم</a></h2>
+        <p class="excerpt">ملخص صغير للمقال يظهر هنا لإغراء القارئ لقراءة المزيد...</p>
+        <div class="card-meta">
+          <span class="read-time">3 دقائق</span>
+          <div class="share-fab">
+            <button class="share-btn">مشاركة</button>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="post-card">
+      <img data-src="assets/img/post2.jpg" alt="post2" class="lazy" />
+      <div class="card-body">
+        <a class="cat" href="#">مقالات</a>
+        <h2><a href="post2.html">قائمة أفضل التطبيقات لهذا العام</a></h2>
+        <p class="excerpt">مختصر عن المقال عن أفضل التطبيقات التي ننصح بها...</p>
+        <div class="card-meta"><span class="read-time">6 دقائق</span><button class="share-btn">مشاركة</button></div>
+      </div>
+    </article>
+
+    <article class="post-card">
+      <img data-src="assets/img/post3.jpg" alt="post3" class="lazy" />
+      <div class="card-body">
+        <a class="cat" href="#">نصائح</a>
+        <h2><a href="post3.html">كيف تسرع موقعك بخطوات بسيطة</a></h2>
+        <p class="excerpt">تعلم أساسيات تحسين الأداء وتقليل زمن التحميل...</p>
+        <div class="card-meta"><span class="read-time">5 دقائق</span><button class="share-btn">مشاركة</button></div>
+      </div>
+    </article>
+  </section>
+
+  <aside class="sidebar">
+    <div class="ad ad-top">مكان إعلان 300×250</div>
+    <div class="most-read">
+      <h4>الأكثر قراءة</h4>
+      <ol>
+        <li><a href="post2.html">أفضل تطبيقات 2025</a></li>
+        <li><a href="post3.html">تحسين سرعة الموقع</a></li>
+      </ol>
+    </div>
+    <div class="subscribe">
+      <h4>اشترك</h4>
+      <form id="newsletter">
+        <input type="email" placeholder="البريد الإلكتروني" required>
+        <button>اشترك</button>
+      </form>
+    </div>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <p>© مجلتي 2025 — جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
